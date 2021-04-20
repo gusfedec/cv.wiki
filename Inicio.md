@@ -1,4 +1,4 @@
-**Apuntes**
+<h1><strong>Apuntes</strong></h1>
 
 **Instalar bash-it**
 
