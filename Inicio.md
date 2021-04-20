@@ -1,4 +1,4 @@
-# Apuntes
+## ### ## # ## # Apuntes
 
 **Instalar bash-it**
 
@@ -16,8 +16,9 @@ https://caniuse.com/flexbox
 
 https://autoprefixer.github.io/
 
-Libros:
-# **https://books.goalkicker.com/**
+**Libros:**
+### # **https://books.goalkicker.com/**
 
-Api Web
+**Api Web**
+
 https://swapi.dev/
