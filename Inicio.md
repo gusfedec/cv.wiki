@@ -16,4 +16,8 @@ https://caniuse.com/flexbox
 
 https://autoprefixer.github.io/
 
+Libros:
 # **https://books.goalkicker.com/**
+
+Api Web
+https://swapi.dev/
