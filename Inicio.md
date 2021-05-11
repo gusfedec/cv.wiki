@@ -2,6 +2,8 @@
 
 Instalar Neofetch para info en terminal
 
+https://www.binarytides.com/linux-commands-hardware-info/
+
 **Instalar bash-it**
 
 https://github.com/Bash-it/bash-it
