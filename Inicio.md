@@ -1,5 +1,7 @@
 <h1><strong>Apuntes</strong></h1>
 
+Instalar Neofetch para info en terminal
+
 **Instalar bash-it**
 
 https://github.com/Bash-it/bash-it
