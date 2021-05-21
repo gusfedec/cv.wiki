@@ -1,5 +1,7 @@
 <h1><strong>Apuntes</strong></h1>
 
+https://gist.github.com/nicolezimerman/939e9b3dd35c615811282cd5a01c07fc
+
 Instalar Neofetch para info en terminal
 
 https://www.binarytides.com/linux-commands-hardware-info/
