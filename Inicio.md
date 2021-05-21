@@ -1,5 +1,6 @@
 <h1><strong>Apuntes</strong></h1>
 
+Comandos básicos Git
 https://gist.github.com/nicolezimerman/939e9b3dd35c615811282cd5a01c07fc
 
 Instalar Neofetch para info en terminal
