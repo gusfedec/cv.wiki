@@ -1,5 +1,7 @@
 <h1><strong>Apuntes</strong></h1>
 
+Imagenes aleatorias en la nube https://picsum.photos/
+
 Comandos básicos Git
 https://gist.github.com/nicolezimerman/939e9b3dd35c615811282cd5a01c07fc
 
