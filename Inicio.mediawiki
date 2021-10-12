@@ -1,5 +1,5 @@
 <h1><strong>Apuntes</strong></h1>
-# MongoDB
+MongoDB
 https://www.mongodb.com/developer/quickstart/cheat-sheet/
 
 Comandos básicos Git
