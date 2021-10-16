@@ -35,6 +35,7 @@ https://swapi.dev/
 Imagenes aleatorias en la nube https://picsum.photos/
 
 ## Observales
+### OPERADORES DE FILTRADO
 
 `const source$ = Rx.Observable.from([1,2,2,2,3,4,5,6,7,8]);`
 `source$`
