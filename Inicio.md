@@ -54,3 +54,6 @@ Imagenes aleatorias en la nube https://picsum.photos/
   `// Podemos filtrar a lo largo del tiempo. ThrottleTime emite el último valor después de 100 ms`
   `.throttleTime(100) // 4`
   `.subscribe(console.log); // OUTPUT >> 4`
+
+https://pablomagaz.com/blog/como-funcionan-operadores-rxjs
+https://puntotech.github.io/rxjs-docu/concepts/observer
