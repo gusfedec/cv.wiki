@@ -1,4 +1,4 @@
-## https://app.quicktype.io/
+## https://app.quicktype.io/ Para transformar Json en structuras en varios lenguajes
 
 <h1><strong>Apuntes</strong></h1>
 MongoDB
