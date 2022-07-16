@@ -60,3 +60,6 @@ Imagenes aleatorias en la nube https://picsum.photos/
 https://pablomagaz.com/blog/como-funcionan-operadores-rxjs
 
 https://puntotech.github.io/rxjs-docu/concepts/observer
+
+Instalar JAVA y JAVA_HOME
+https://www.digitalocean.com/community/tutorials/how-to-install-java-with-apt-on-ubuntu-20-04-es
