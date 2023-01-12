@@ -64,3 +64,5 @@ https://puntotech.github.io/rxjs-docu/concepts/observer
 Instalar JAVA y JAVA_HOME
 https://www.digitalocean.com/community/tutorials/how-to-install-java-with-apt-on-ubuntu-20-04-es
 https://www.codegrepper.com/code-examples/shell/CAPACITOR_ANDROID_STUDIO_PATH
+
+https://techvblogs.com/blog/install-multiple-php-versions-on-ubuntu-22-04
