@@ -66,3 +66,6 @@ https://www.digitalocean.com/community/tutorials/how-to-install-java-with-apt-on
 https://www.codegrepper.com/code-examples/shell/CAPACITOR_ANDROID_STUDIO_PATH
 
 https://techvblogs.com/blog/install-multiple-php-versions-on-ubuntu-22-04
+
+INSTALAR MYSQL 5.6
+https://gist.github.com/vinodpandey/1a4b5b8228f9a000ca236820185fc3bc
