@@ -68,8 +68,11 @@ https://www.codegrepper.com/code-examples/shell/CAPACITOR_ANDROID_STUDIO_PATH
 https://techvblogs.com/blog/install-multiple-php-versions-on-ubuntu-22-04
 
 `NOTICE: Not enabling PHP 7.1 FPM by default.`
+
 `NOTICE: To enable PHP 7.1 FPM in Apache2 do:`
+
 `NOTICE: a2enmod proxy_fcgi setenvif`
+
 `NOTICE: a2enconf php7.1-fpm`
 
 
